@@ -28,6 +28,9 @@
 
     /* transitions */
     --transition-fast: 200ms ease;
+    --transition-medium: 400ms ease;
+    --transition-slow: 600ms ease;
+    --transition--super-slow: 800ms ease;
 
     /* layout */
     --container-width: 1200px;
