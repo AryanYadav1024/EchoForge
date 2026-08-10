@@ -25,14 +25,24 @@ section{
     padding: var(--spacing-xl) 0;
 }
 
-feature .ul{
+.features ul{
     display: grid;
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: 1fr;
     gap: var(--spacing-lg);
 }
+@media(min-width:768px){
+.features ul{
+    grid-template-columns: repeat(2,1fr);
+}
+}   
 
-industries .ul{
+.industries ul{
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: 1fr;
     gap: var(--spacing-lg);
+}
+@media(min-width:768px){
+.industries ul{
+    grid-template-columns: repeat(3,1fr);
+}
 }
