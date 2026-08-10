@@ -1,0 +1,38 @@
+body{
+    background-color: var(--background);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    gap: var(--spacing-md);
+    padding: var(--spacing-sm);
+}
+
+.hero{
+    text-align:center;
+    padding: var(--spacing-xl);
+}
+
+section{
+    padding: var(--spacing-xl) 0;
+}
+
+feature .ul{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: var(--spacing-lg);
+}
+
+industries .ul{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: var(--spacing-lg);
+}
