@@ -1,64 +1,135 @@
-body{
+/* Global Styles */
+body {
     background-color: var(--background);
     color: var(--text);
     font-family: system-ui, sans-serif;
 }
 
-header .container{
+
+/* Header */
+header .container {
     display: flex;
-    flex-direction:column;
+    flex-direction: column;
     gap: var(--spacing-md);
     justify-content: center;
     align-items: center;
 }
-@media(min-width:768px){
-    header .container{
-        flex-direction:row;
-        align-items:center;
-        justify-content:space-between;
-    }
-}
 
-nav ul{
+
+/* Navigation */
+nav ul {
     display: flex;
     gap: var(--spacing-md);
     padding: var(--spacing-sm);
 }
 
 
-.hero{
-    text-align:center;
-    padding: var(--spacing-xl);
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 7rem;
+    background-color: var(--surface);
 }
 
-.hero h1{
-    font-size: clamp(var(--font-size-lg),
-     5vw,
-     var(--font-size-xl));
+.hero h1 {
+    font-size: clamp(
+        var(--font-size-lg),
+        5vw,
+        var(--font-size-xl)
+    );
 }
 
-section{
-    padding: var(--spacing-xl) 0;
+
+/* Common Section Styling */
+section {
+    padding-block: 5rem;
 }
 
-.features ul{
+
+/* Problem Section */
+.problem .container{
     display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--spacing-lg);
-}
-@media(min-width:768px){
-.features ul{
     grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 1fr 1.5fr;
+    gap: var(--spacing-md);
 }
-}   
 
-.industries ul{
+.problem .container h2{
+    grid-column: span 2;
+    grid-row: span 1;
+    text-align: center;
+}
+
+.problem .container p{
+    grid-column: 1 / 2;
+    grid-row: span 1;
+    text-align: center;
+}
+.problem .container ul{
+    grid-column: 2 / 3;
+    grid-row: span 1;
+    text-align: center;
+    list-style: circle;
+}
+
+
+
+/* Solutions Section */
+.solution {
+    background-color: var(--surface);
+}
+
+
+/* Features Section */
+.features ul {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--spacing-lg);
 }
-@media(min-width:768px){
-.industries ul{
-    grid-template-columns: repeat(3,1fr);
+
+
+/* Industries Section */
+.industries {
+    background-color: var(--surface);
 }
+
+.industries ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+}
+
+
+/* Footer */
+footer {
+    background-color: var(--surface);
+    padding-block: 2rem;
+}
+
+footer ul {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-xl);
+    justify-content: space-evenly;
+}
+
+
+/* Tablet/Desktop Layout */
+@media (min-width: 768px) {
+
+    header .container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+
+    .features ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .industries ul {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
